@@ -1,7 +1,7 @@
 # SU2 to Tecplot
 
 Convert a single-zone ASCII SU2 mesh to Tecplot ASCII DAT or binary PLT.
-The converter writes mesh geometry and connectivity only. It does not require SU2, MMG or a flow solution.
+The converter writes mesh geometry and connectivity only. 
 
 ## Quick start
 
